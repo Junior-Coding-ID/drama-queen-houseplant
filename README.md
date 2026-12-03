@@ -8,9 +8,9 @@ Entry for the make.fun bounty **Drama Queen Houseplant** — one line of text, i
 
 ## Badges
 
-![Drama Queen Houseplant](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)
-![Rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Junior-Coding-ID/drama-queen-houseplant/rank.svg)
-![Reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Junior-Coding-ID/drama-queen-houseplant/reward.svg)
+[![Drama Queen Houseplant](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![Rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Junior-Coding-ID/drama-queen-houseplant/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![Reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Junior-Coding-ID/drama-queen-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 ## Entry
 
